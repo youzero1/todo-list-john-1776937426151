@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/todo/todofilter.tsx","./src/components/todo/todoinput.tsx","./src/components/todo/todoitem.tsx","./src/hooks/usetodos.ts","./src/lib/utils.ts","./src/pages/home.tsx","./src/types/index.ts"],"version":"5.9.3"}
